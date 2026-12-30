@@ -17,7 +17,7 @@ Elektrikli araçlarda **WLTP Class 3** hız-zaman profilini kullanarak frenleme 
 | **Konu** | Çekiş Motorları ve Sürüş Dinamiği |
 | **Ders Sorumlusu** | Prof. Dr. Ahmet Karaküçük |
 | **Geliştiriciler** | Mehmet Ali Olgun, Enes Gürel |
-
+| **üniversite ve bölüm** | Bursa Uludağ üniversitesi Hibrit ve Elektrikli Taşıtlar Teknolojisi |
 ---
 
 ## ✨ Özellikler
